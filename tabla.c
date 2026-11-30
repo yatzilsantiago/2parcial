@@ -1,21 +1,15 @@
 #include <stdio.h>
-int main (void){
-    int n,A,B,i;
 
-    scanf("%d",&n);
-    scanf("%d",&A);
-    scanf("%d",&B);
+int main(void) {
+    int n;
 
-    for(int i=0;i<10;i++){
-        printf("%ix%i=%i",i,n,ixn);
-        if((ixn)%2==0)
-            printf("(par)");
-        else
-            printf("(impar)");
+    if (scanf("%d", &n) != 1) {
+        return 0;
     }
-    for( ;a<=b;a++){
 
-    }    
+    for (int i = 0; i <= 10; i++) {
+        printf("%d x %d = %d\n", n, i, n * i);
+    }
 
     return 0;
 }

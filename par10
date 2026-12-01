@@ -1,0 +1,11 @@
+/*  si n es par sumas, si n es impar restar 2*/
+
+#include <stdio.h>
+main (void){
+int n, cont=0;
+
+    
+
+
+    return 0;
+}
